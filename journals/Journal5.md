@@ -92,4 +92,6 @@ Now, I have a working random position spawner bound to the ground layer of my ti
 
 ___
 
-### Nov
+### Nov 30
+
+To clean up trash, I decided to use the spacebar to trigger the act. Using a bool to assign the player tag, I called it true if the player triggers the trash's collision, and false if it isn't. This way, I can initiate trash clean up if they overlap.

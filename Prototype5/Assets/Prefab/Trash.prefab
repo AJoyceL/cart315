@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 5753078863819364725}
   - component: {fileID: 358788209929644655}
   - component: {fileID: 3242883539867563201}
+  - component: {fileID: -6396226364046674857}
   m_Layer: 0
   m_Name: Trash
   m_TagString: Trash
@@ -138,3 +139,15 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.33, y: 0.3}
   m_EdgeRadius: 0
+--- !u!114 &-6396226364046674857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4349447389507768728}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba885e0cd02914969a153a3d772bfa9b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Cleaning
