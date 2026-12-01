@@ -116,4 +116,9 @@ Continuing on the timer, I created a temporary losing scene to call ocne the tim
 Both work as intended, although I might have to see if it's possible for Unity to recall the previous scene so that I can use the same script for all Days.
 
 To get it cleared, I created a startGame scene with a script to call loadGame as a button function to start the Day1 scene. I wrote down basic instructions for players on the Menu scene, but I'm planning on having text appear when the player is triggering the option to restock shelves and clean floors.
-I think that doing it this way would make playing the game easier, having an UI text appear to know what to click/press.  
+I think that doing it this way would make playing the game easier, having an UI text appear to know what to click/press.
+
+I want to create a task list to let players know what to do once in-game. I used this score controller [reference](https://www.youtube.com/watch?v=ToYQB8-hDe0) to make a cleaning controller. Rather than creating 2 different scripts for the count, I combined the UI and controller into one script called CleaningController.cs. 
+Instead of counting up from 0, I used AddTrash() to call the trashAmount instantiated in trashSpawner with cleaningController.AddTrash();
+To count down, I did the same as before, but with CleanTrash();. Calling it with cleaningController.CleanTrash(); in TrashSpawner.cs. 
+AddTrash() increases the trashCount, while CleanTrash decreases trashCount when the player cleans the floor. 

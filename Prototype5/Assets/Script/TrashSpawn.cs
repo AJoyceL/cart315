@@ -7,10 +7,14 @@ public class Trash : MonoBehaviour
     public GameObject trashPrefab; //trash prefab
     public Tilemap groundTilemap; //ground tilemap
 
+    private CleaningController cleaningController;
+
     public int trashAmount;
 
     void Start()
     {
+        cleaningController = FindFirstObjectByType<CleaningController>();
+
         trashAmount = Random.Range(4, 10); //range of trash amount
 
         BoundsInt bounds = groundTilemap.cellBounds;
@@ -30,6 +34,8 @@ public class Trash : MonoBehaviour
 
                     Instantiate(trashPrefab, spawnPosition, Quaternion.identity);
 
+                    cleaningController.AddTrash();
+                    
                     break;
                 }
             }
