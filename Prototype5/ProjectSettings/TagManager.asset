@@ -11,6 +11,7 @@ TagManager:
   - Trash
   - Register
   - Cues
+  - Arrow
   layers:
   - Default
   - TransparentFX

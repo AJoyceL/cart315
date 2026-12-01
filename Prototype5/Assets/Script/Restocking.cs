@@ -1,15 +1,25 @@
+
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class Restocking : MonoBehaviour
 {
     private bool playerOver;
+    private bool arrowON;
+    private GameObject arrow;
 
     void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag("Player"))
         {
             playerOver = true;
-        }     
+        }
+
+        if (other.CompareTag("Arrow"))
+        {
+            arrowON = true;
+            arrow = other.gameObject;
+        }
     }
 
     void OnTriggerExit2D(Collider2D other)
@@ -17,6 +27,24 @@ public class Restocking : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerOver = false;
+        }
+
+        if (other.CompareTag("Arrow"))
+        {
+            arrowON = false;
+            arrow = null;
+        }
+    }
+
+    void Update()
+    {
+        if (playerOver && arrowON && Keyboard.current.eKey.wasPressedThisFrame)
+        {
+            Destroy(arrow);
+            arrowON = false;
+            arrow = null;
+
+            Debug.Log("Shelf restocked!");
         }
     }
 }

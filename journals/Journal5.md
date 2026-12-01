@@ -98,3 +98,6 @@ To clean up trash, I decided to use the spacebar to trigger the act. Using a boo
 
 I created a new one called ArrowCue in specific spots for arrows to spawn in and let the player know which shelves need to restock. After establishing the location, I reused the trashSpawner, changing the tilemap, prefab and amount variable name to fit the arrows.
 The arrows will randomly select which space to spawn on within the range of 3-7 with 13 restockable objects.
+
+I changed the amount from 3-7 to 5-9 arrow cues, because it felt like there wasn't a lot of shelves to restock. For that, I expanded the previous OnTrigger to include the arrow cues prefab. Both the shelves and arrow prefabs have boxColliders, but the restock will *only* trigger if the shelf's collider detect both player and arrow. 
+When the player presses E, the shelf is restocked and the arrow's destroyed. 
