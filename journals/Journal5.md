@@ -114,4 +114,6 @@ ___
 
 Continuing on the timer, I created a temporary losing scene to call ocne the timer reaches the end. I added the scene.manager to the stopTimer() in timer.cs to load the lose scene. Seeing that it works, I created a new script called Restart to restart the scene and linked it to the button I created for that function. 
 Both work as intended, although I might have to see if it's possible for Unity to recall the previous scene so that I can use the same script for all Days.
-  
+
+To get it cleared, I created a startGame scene with a script to call loadGame as a button function to start the Day1 scene. I wrote down basic instructions for players on the Menu scene, but I'm planning on having text appear when the player is triggering the option to restock shelves and clean floors.
+I think that doing it this way would make playing the game easier, having an UI text appear to know what to click/press.  

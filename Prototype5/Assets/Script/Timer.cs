@@ -6,7 +6,7 @@ public class Timer : MonoBehaviour
 {
     public TMP_Text TimerText;
 
-    private float timer = 540f; //timer shoudl say 9:00
+    private float timer = 420f; //timer should say 7:00
     // private bool isTimer = false;
 
     void Update()
@@ -24,27 +24,16 @@ public class Timer : MonoBehaviour
         TimerText.text = string.Format("{0:00}:{1:00}", min, sec);
     }
 
-    // public void StartTimer()
-    // {
-    //     isTimer = true;
-    // }
-
     public void StopTimer()
     {
-        if (timer > 545f)
+        if (timer > 660f)
         {
             LoadEnd();
         }
     }
 
-    // public void ResetTimer()
-    // {
-    //     timer = 0f;
-    // }
-
     public void LoadEnd()
     {
-        // Debug.Log("Button called");
         SceneManager.LoadScene("Lose");
     }
 }
