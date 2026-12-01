@@ -10,7 +10,7 @@ public class ArrowSpawn : MonoBehaviour
 
     void Start()
     {
-        arrowAmount = Random.Range(4, 7); //range of trash amount
+        arrowAmount = Random.Range(3, 7); //range of trash amount
 
         BoundsInt bounds = cueTilemap.cellBounds;
 

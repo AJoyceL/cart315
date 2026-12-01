@@ -95,3 +95,6 @@ ___
 ### Nov 30
 
 To clean up trash, I decided to use the spacebar to trigger the act. Using a bool to assign the player tag, I called it true if the player triggers the trash's collision, and false if it isn't. This way, I can initiate trash clean up if they overlap.
+
+I created a new one called ArrowCue in specific spots for arrows to spawn in and let the player know which shelves need to restock. After establishing the location, I reused the trashSpawner, changing the tilemap, prefab and amount variable name to fit the arrows.
+The arrows will randomly select which space to spawn on within the range of 3-7 with 13 restockable objects.
