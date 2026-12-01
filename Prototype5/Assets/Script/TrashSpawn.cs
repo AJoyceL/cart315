@@ -11,7 +11,7 @@ public class Trash : MonoBehaviour
 
     void Start()
     {
-        trashAmount = Random.Range(3, 7); //range of trash amount
+        trashAmount = Random.Range(4, 10); //range of trash amount
 
         BoundsInt bounds = groundTilemap.cellBounds;
 

@@ -10,6 +10,7 @@ TagManager:
   - Exit
   - Trash
   - Register
+  - Cues
   layers:
   - Default
   - TransparentFX
@@ -19,7 +20,7 @@ TagManager:
   - UI
   - Obstacles
   - Ground
-  - 
+  - Cues
   - 
   - 
   - 
@@ -58,6 +59,9 @@ TagManager:
     locked: 0
   - name: Player
     uniqueID: 2762737301
+    locked: 0
+  - name: Cues
+    uniqueID: 592312053
     locked: 0
   m_RenderingLayers:
   - Default
