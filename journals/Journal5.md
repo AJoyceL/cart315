@@ -110,4 +110,8 @@ I will have to create a script to check all tasks later on and an exit door scri
 
 ___
 
-### Nov 
+### Dec 1
+
+Continuing on the timer, I created a temporary losing scene to call ocne the timer reaches the end. I added the scene.manager to the stopTimer() in timer.cs to load the lose scene. Seeing that it works, I created a new script called Restart to restart the scene and linked it to the button I created for that function. 
+Both work as intended, although I might have to see if it's possible for Unity to recall the previous scene so that I can use the same script for all Days.
+  

@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Timer : MonoBehaviour
 {
@@ -12,6 +13,7 @@ public class Timer : MonoBehaviour
     {
         timer += Time.deltaTime;
         DisplayTime();
+        StopTimer();
     }
 
     void DisplayTime()
@@ -27,15 +29,24 @@ public class Timer : MonoBehaviour
     //     isTimer = true;
     // }
 
-    // public void StopTimer()
-    // {
-    //     isTimer = false;
-    // }
+    public void StopTimer()
+    {
+        if (timer > 545f)
+        {
+            LoadEnd();
+        }
+    }
 
     // public void ResetTimer()
     // {
     //     timer = 0f;
     // }
+
+    public void LoadEnd()
+    {
+        // Debug.Log("Button called");
+        SceneManager.LoadScene("Lose");
+    }
 }
 
 
