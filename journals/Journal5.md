@@ -101,3 +101,13 @@ The arrows will randomly select which space to spawn on within the range of 3-7 
 
 I changed the amount from 3-7 to 5-9 arrow cues, because it felt like there wasn't a lot of shelves to restock. For that, I expanded the previous OnTrigger to include the arrow cues prefab. Both the shelves and arrow prefabs have boxColliders, but the restock will *only* trigger if the shelf's collider detect both player and arrow. 
 When the player presses E, the shelf is restocked and the arrow's destroyed. 
+
+The last thing I worked on today is adding a timer. By following this [reference](https://www.youtube.com/watch?v=aG17wJxFhyw), I made a working timer that counts time up, rather than down.
+The shift starts at 9pm, so my timer = 540f (9 x 60 sec), and the Int min and Int sec will round the time number. 
+
+For now, I commented out the StartTimer, StopTimer and ResetTimer, but I will intergrate them into the code to start the clock the moment the player object moves and will stop the timer when the player finishes all their tasks and leaves the store. 
+I will have to create a script to check all tasks later on and an exit door script to manage clocking out. 
+
+___
+
+### Nov 
