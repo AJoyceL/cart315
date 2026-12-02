@@ -156,3 +156,6 @@ Rather than calling it directly in the scenemanager script, I'm calling the spec
 Day 1 will become Day 2.
 Day 2 will become Day 3.
 Etc.
+
+To increse the dificulty of the ghost, I made MonsterPresence to make the ghost appear and disapear at random with SpriteRender and Random.Range(5f, 20f). The Ghost will appear and disapear between 5 and 20 seconds in a loop. However, if the player is within range, the Ghost will remain visible unless the player moves outside of the GHost's range sight.
+For the script, I reused previous scripts in this prototype.
