@@ -12,6 +12,7 @@ TagManager:
   - Register
   - Cues
   - Arrow
+  - Box
   layers:
   - Default
   - TransparentFX
@@ -22,7 +23,7 @@ TagManager:
   - Obstacles
   - Ground
   - Cues
-  - 
+  - Box
   - 
   - 
   - 
@@ -63,6 +64,9 @@ TagManager:
     locked: 0
   - name: Cues
     uniqueID: 592312053
+    locked: 0
+  - name: Box
+    uniqueID: 620836173
     locked: 0
   m_RenderingLayers:
   - Default

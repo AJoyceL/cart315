@@ -124,3 +124,8 @@ To count down, I did the same as before, but with CleanTrash();. Calling it with
 AddTrash() increases the trashCount, while CleanTrash decreases trashCount when the player cleans the floor. 
 
 I did exactly the same thing for restocking. Its the same method, but with different names. 
+
+I tried using the same method for cleanign and restocking to make the storage door a collider to pick up boxes to restock the shelves, but it wouldn't worked. The script registered that the Ekey was ressed and that the player collided with the empty object, but when pressed the console showed that the player target wasn't rejistered and the box spawned is false. I tried putting the code into AI to see what I did wrong, but it said it was correct. 
+I spent too long on this, so I'll come back to it later when I've established the main game. 
+
+
