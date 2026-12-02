@@ -128,4 +128,7 @@ I did exactly the same thing for restocking. Its the same method, but with diffe
 I tried using the same method for cleanign and restocking to make the storage door a collider to pick up boxes to restock the shelves, but it wouldn't worked. The script registered that the Ekey was ressed and that the player collided with the empty object, but when pressed the console showed that the player target wasn't rejistered and the box spawned is false. I tried putting the code into AI to see what I did wrong, but it said it was correct. 
 I spent too long on this, so I'll come back to it later when I've established the main game. 
 
-For the monster, I found this [asset pack](https://zerie.itch.io/tiny-rpg-character-asset-pack-02) to use for it.
+For the ghost, I'm using a red, rounded square so that it stands out against the neon lime of the store. I adapted this [script](https://youtu.be/40oTxM6cSYw?si=DibXxvcPEX2h2-tX) to make the Ghost game Object walk around the store. It's bound to the ground tilemap instead of waypoints (I wanted it to be able to walk all around at random, not just confined to walk between specific points) and can't walk outside the store's wall, but it can phase through shelves and obstacles *within* the store. 
+While it might be inconvenient as a code, this phasing through objects situation can create a more intense or dificult game for players when they have to avoid being seen and caught by the ghost. If it can fly through walls, it can unsuspectantly catch you from across the  shelf. 
+
+Although I'm going to have to make the shelves block it's view.

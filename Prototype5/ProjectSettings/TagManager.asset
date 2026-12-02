@@ -13,6 +13,7 @@ TagManager:
   - Cues
   - Arrow
   - Box
+  - Monster
   layers:
   - Default
   - TransparentFX
@@ -24,7 +25,7 @@ TagManager:
   - Ground
   - Cues
   - Box
-  - 
+  - Monster
   - 
   - 
   - 
@@ -61,6 +62,9 @@ TagManager:
     locked: 0
   - name: Player
     uniqueID: 2762737301
+    locked: 0
+  - name: Monster
+    uniqueID: 2803747511
     locked: 0
   - name: Cues
     uniqueID: 592312053
