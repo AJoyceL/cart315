@@ -2,6 +2,7 @@
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Tilemaps;
+using UnityEngine.SceneManagement;
 
 public class MonsterPatrol : MonoBehaviour
 {
@@ -10,11 +11,13 @@ public class MonsterPatrol : MonoBehaviour
     public float moveSpeed = 2f;
     public float waitTime = 2f;
     private float sightRange = 6f;
+    private float atkRange = .5f;
 
     private Vector3 targetPosition;
     private float waitTimer;
     private bool waiting;
     private bool playerInSight;
+    private bool playerInAtkRange;
 
     Transform target;
     Vector2 moveDirection;
@@ -43,10 +46,20 @@ public class MonsterPatrol : MonoBehaviour
     {
         if (target)
         {
-            // Check if player is within sight range
+            // Check if player is within range
             float distance = Vector2.Distance(transform.position, target.position);
-            playerInSight = distance <= sightRange;
 
+            playerInSight = distance <= sightRange;
+            playerInAtkRange = distance <= atkRange;
+
+            // Attack if player is close enough
+            if (playerInAtkRange)
+            {
+                Attack();
+                return;
+            }
+
+            // Chase if player is within sight range
             if (playerInSight)
             {
                 moveDirection = (target.position - transform.position).normalized;
@@ -81,9 +94,9 @@ public class MonsterPatrol : MonoBehaviour
         }
     }
 
-   private void FixedUpdate()
+    private void FixedUpdate()
     {
-        if (waiting)
+        if (playerInAtkRange || waiting)
         {
             rb.linearVelocity = Vector2.zero;
         }
@@ -91,6 +104,13 @@ public class MonsterPatrol : MonoBehaviour
         {
             rb.linearVelocity = moveDirection * moveSpeed;
         }
+    }
+
+    void Attack()
+    {
+        rb.linearVelocity = Vector2.zero;
+        Restart.GhostCaught();
+        SceneManager.LoadScene("Lose");
     }
 
     void ChooseDestination()

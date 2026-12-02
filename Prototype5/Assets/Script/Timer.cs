@@ -9,6 +9,7 @@ public class Timer : MonoBehaviour
     private float timer = 420f; //timer should say 7:00
     // private bool isTimer = false;
 
+    private Restart Restart;
     void Update()
     {
         timer += Time.deltaTime;
@@ -26,7 +27,7 @@ public class Timer : MonoBehaviour
 
     public void StopTimer()
     {
-        if (timer > 660f)
+        if (timer > 660f) //11:00 = 660f
         {
             LoadEnd();
         }
@@ -34,6 +35,7 @@ public class Timer : MonoBehaviour
 
     public void LoadEnd()
     {
+        Restart.TimeOut();
         SceneManager.LoadScene("Lose");
     }
 }

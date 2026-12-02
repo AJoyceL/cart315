@@ -139,3 +139,7 @@ ___
 
 I started with making the patrol, I followed this [tutorial](https://youtu.be/m1x9YFzTX2A?si=i60WGgJPWNOb3NFM) to make the monster follow the player, and reused pieces of my Prototype4's walkingMonster to make it *only* follow the player when its within sight range. If the player is outside of the ghost's range, it'll lose interest and continue patrolling the store until the player walks back withint sight range.
 With Vector2 moveDirection implemented, the square will turn to face the direction it's moving. This way, the player will have an indication when the ghost is following it.
+
+I reused my Prototype4 script to make the ghost's attack, with the playerInSight activated at 6f, and the playerInAtkRange = .5f, if the ghost's box collider hits the player's at .5f, it calls the lose scene.
+Seeing that I'm using the same scene for the timer and beign caught, I expanded the retsart script to adapt the text liek I did with the RestockingController and CleanignController. However, seeing that they're static texts(the text won't change gradually) I started the function with public static void.
+ 
