@@ -151,3 +151,8 @@ Ultimately, the text should appear in the same spot eahc time. If the player isn
 To call the end of the shift once all tasks are completed, I made an empty gameObject with box colliders for each door and used the same method as the cleaning and restocking to trigger the win scene that I made by duplicating the Lose scene and changed the texts and script to NextShift to call the next day. 
 To register the trash and shelves count, I used gameObject.FindGameObjectWithTag() to find the gameObjects with the Trash and Arrow tags. If all tasks are completed, (trashCount = 0 & arrowCount = 0) you can leave by colliding with the doors and call the win scene.
 One issue with this would be that I might have to code using scenemanager.LoadScene("Day" + 1) to call the next shift sp that I don't have to create multiple win scenes. I'll see  if it's possible.
+
+Rather than calling it directly in the scenemanager script, I'm calling the specific scene from the ClockOut script so that it can register which scene you're currently in. [GetActiveScene()](https://docs.unity3d.com/6000.1/Documentation/ScriptReference/SceneManagement.SceneManager.html).name will get the current day. The currentDay uses int.Parse to convert the text into number, so it'll replace "Day" and "(the number)". This way, NextShift.nextScene will call the next day with "Day" + (currentDay +1). 
+Day 1 will become Day 2.
+Day 2 will become Day 3.
+Etc.

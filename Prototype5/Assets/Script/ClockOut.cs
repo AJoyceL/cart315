@@ -38,6 +38,13 @@ public class ClockOut : MonoBehaviour
             {
                 completedTasks = true;
                 Debug.Log("All tasks completed! Loading Win scene.");
+                
+                string currentScene = SceneManager.GetActiveScene().name;
+
+                int currentDay = int.Parse(currentScene.Replace("Day", ""));
+
+                NextShift.nextScene = "Day" + (currentDay + 1);
+
                 SceneManager.LoadScene("Win");
             }
         }
