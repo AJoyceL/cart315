@@ -110,6 +110,10 @@ public class MonsterPatrol : MonoBehaviour
     {
         rb.linearVelocity = Vector2.zero;
         Restart.GhostCaught();
+
+        string currentScene = SceneManager.GetActiveScene().name;
+        
+        Restart.PreviousScene = currentScene;
         SceneManager.LoadScene("Lose");
     }
 

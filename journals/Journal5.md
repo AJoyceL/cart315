@@ -159,3 +159,5 @@ Etc.
 
 To increse the dificulty of the ghost, I made MonsterPresence to make the ghost appear and disapear at random with SpriteRender and Random.Range(5f, 20f). The Ghost will appear and disapear between 5 and 20 seconds in a loop. However, if the player is within range, the Ghost will remain visible unless the player moves outside of the GHost's range sight.
 For the script, I reused previous scripts in this prototype.
+
+I used the same method as the NextShift's code to roload the previous scene when you lose. Though I removed the Int currentDay because I wanted to recall the day, not move to the following day.

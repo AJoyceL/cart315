@@ -6,15 +6,16 @@ public class Restart : MonoBehaviour
 {
     public TMP_Text restartText;
     private static string endText;
+    public static string PreviousScene;
 
     void Start()
     {
         restartText.text = endText;
     }
-    // Update is called once per frame
+
     public void ReLoad()
     {
-        SceneManager.LoadScene("Day1");
+        SceneManager.LoadScene(PreviousScene);
         Debug.Log("Reloading");
     }
 
@@ -27,6 +28,7 @@ public class Restart : MonoBehaviour
     {
         endText = "You were caught by the ghost!";
     }
+
     public static void clearKey()
     {
         endText = "";

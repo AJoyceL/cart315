@@ -36,6 +36,9 @@ public class Timer : MonoBehaviour
     public void LoadEnd()
     {
         Restart.TimeOut();
+        string currentScene = SceneManager.GetActiveScene().name;
+        
+        Restart.PreviousScene = currentScene;
         SceneManager.LoadScene("Lose");
     }
 }

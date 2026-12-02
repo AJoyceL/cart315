@@ -515,6 +515,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -6754024650432292317, guid: 99cdec3aa6113494fa65d9ea4b885de4, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5084643585985930283, guid: 99cdec3aa6113494fa65d9ea4b885de4, type: 3}
       propertyPath: groundTilemap
       value: 
