@@ -1,0 +1,45 @@
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class ClockOut : MonoBehaviour
+{
+    private bool playerOver;
+    private bool completedTasks;
+
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            playerOver = true;
+            Debug.Log("Player entered clock-out area!");
+        }
+    }
+
+    void OnTriggerExit2D(Collider2D other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            playerOver = false;
+            Debug.Log("Player left clock-out area!");
+        }
+    }
+
+    void Update()
+    {
+        if (playerOver && !completedTasks)
+        {
+            int trashCount = GameObject.FindGameObjectsWithTag("Trash").Length;
+            int arrowCount = GameObject.FindGameObjectsWithTag("Arrow").Length;
+
+            Debug.Log("Trash remaining: " + trashCount);
+            Debug.Log("Arrows remaining: " + arrowCount);
+
+            if (trashCount == 0 && arrowCount == 0)
+            {
+                completedTasks = true;
+                Debug.Log("All tasks completed! Loading Win scene.");
+                SceneManager.LoadScene("Win");
+            }
+        }
+    }
+}

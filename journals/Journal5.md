@@ -147,3 +147,7 @@ I used the same structure as the Restart and score controllers to make the text 
 The nexts tep will be to make the text follow the player gameObject as it moves around the store.
 I tried usignt he same method as the cameraFollow, but it wouldn't work, so I manually moved the text to the right position since the camers will always be followign the player no matter the location. 
 Ultimately, the text should appear in the same spot eahc time. If the player isn't interacting with any colliders, the script will call clearKey(); so that the space is clear of text.
+
+To call the end of the shift once all tasks are completed, I made an empty gameObject with box colliders for each door and used the same method as the cleaning and restocking to trigger the win scene that I made by duplicating the Lose scene and changed the texts and script to NextShift to call the next day. 
+To register the trash and shelves count, I used gameObject.FindGameObjectWithTag() to find the gameObjects with the Trash and Arrow tags. If all tasks are completed, (trashCount = 0 & arrowCount = 0) you can leave by colliding with the doors and call the win scene.
+One issue with this would be that I might have to code using scenemanager.LoadScene("Day" + 1) to call the next shift sp that I don't have to create multiple win scenes. I'll see  if it's possible.

@@ -6,17 +6,26 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Day1.unity
+    path: Assets/Scenes/Day3.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
     path: Assets/Scenes/Lose.unity
     guid: 3760e62ec2506492d85ee801127147cd
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Dead.unity
     guid: 2e6d31f532cc54900aa86585073f24bd
   - enabled: 1
     path: Assets/Scenes/Start.unity
     guid: 918b59df640a649499138c221769218f
+  - enabled: 1
+    path: Assets/Scenes/Day1.unity
+    guid: cfda4de3fa5e740dab76238b3f6ec667
+  - enabled: 1
+    path: Assets/Scenes/Win.unity
+    guid: 4779e5934e1034f8eaed3422a3a9f6a2
+  - enabled: 1
+    path: Assets/Scenes/Day2.unity
+    guid: 941234625077b41818a9350efdd88bf9
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
