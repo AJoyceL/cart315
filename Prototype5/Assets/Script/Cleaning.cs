@@ -31,10 +31,7 @@ public class Cleaning : MonoBehaviour
     {
         if (playerOver && Keyboard.current.spaceKey.wasPressedThisFrame)
         {
-            if (cleaningController != null)
-            {
-                cleaningController.CleanTrash();
-            }
+            cleaningController.CleanTrash();
 
             Destroy(gameObject);
 

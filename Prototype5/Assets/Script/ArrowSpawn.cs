@@ -7,10 +7,14 @@ public class ArrowSpawn : MonoBehaviour
     public GameObject arrowPrefab; //trash prefab
     public Tilemap cueTilemap; //ground tilemap
 
+    private RestockingController restockingController;
+
     public int arrowAmount;
 
     void Start()
     {
+        restockingController = FindFirstObjectByType<RestockingController>();
+
         arrowAmount = Random.Range(5, 9); //range of trash amount
 
         BoundsInt bounds = cueTilemap.cellBounds;
@@ -33,6 +37,8 @@ public class ArrowSpawn : MonoBehaviour
                     Instantiate(arrowPrefab, spawnPosition, Quaternion.identity);
 
                     usedPos.Add(cellPosition);
+                    
+                    restockingController.AddShelf();
 
                     break;
                 }

@@ -122,3 +122,5 @@ I want to create a task list to let players know what to do once in-game. I used
 Instead of counting up from 0, I used AddTrash() to call the trashAmount instantiated in trashSpawner with cleaningController.AddTrash();
 To count down, I did the same as before, but with CleanTrash();. Calling it with cleaningController.CleanTrash(); in TrashSpawner.cs. 
 AddTrash() increases the trashCount, while CleanTrash decreases trashCount when the player cleans the floor. 
+
+I did exactly the same thing for restocking. Its the same method, but with different names. 

@@ -8,6 +8,13 @@ public class Restocking : MonoBehaviour
     private bool arrowON;
     private GameObject arrow;
 
+    private RestockingController restockingController;
+
+    void Awake()
+    {
+        restockingController = FindFirstObjectByType<RestockingController>();
+    }
+
     void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag("Player"))
@@ -43,6 +50,8 @@ public class Restocking : MonoBehaviour
             Destroy(arrow);
             arrowON = false;
             arrow = null;
+            
+            restockingController.RestockShelf();
 
             Debug.Log("Shelf restocked!");
         }

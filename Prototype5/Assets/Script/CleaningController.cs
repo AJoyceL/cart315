@@ -10,17 +10,17 @@ public class CleaningController : MonoBehaviour
     public void AddTrash()
     {
         trashCount++;
-        UpdateText();
+        UpdateCleanText();
     }
 
     public void CleanTrash()
     {
         trashCount--;
-        UpdateText();
+        UpdateCleanText();
     }
 
-    void UpdateText()
+    void UpdateCleanText()
     {
-        trashText.text = "Trash: " + trashCount;
+        trashText.text = "Clean: " + trashCount;
     }
 }
