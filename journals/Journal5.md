@@ -144,4 +144,6 @@ I reused my Prototype4 script to make the ghost's attack, with the playerInSight
 Seeing that I'm using the same scene for the timer and beign caught, I expanded the retsart script to adapt the text liek I did with the RestockingController and CleanignController. However, seeing that they're static texts(the text won't change gradually) I started the function with public static void.
 
 I used the same structure as the Restart and score controllers to make the text change when the tasks are triggered. The text will say "Press E to restock" when the player collides with a shelv that needs restocking, and it'll say "Press SPACE to clean." when colliding with trash gameObjects. 
-The nexts tep will be to make the text follow the player gameObject as it moves aroudnthe store.
+The nexts tep will be to make the text follow the player gameObject as it moves around the store.
+I tried usignt he same method as the cameraFollow, but it wouldn't work, so I manually moved the text to the right position since the camers will always be followign the player no matter the location. 
+Ultimately, the text should appear in the same spot eahc time. If the player isn't interacting with any colliders, the script will call clearKey(); so that the space is clear of text.
