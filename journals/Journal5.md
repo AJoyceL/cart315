@@ -132,3 +132,10 @@ For the ghost, I'm using a red, rounded square so that it stands out against the
 While it might be inconvenient as a code, this phasing through objects situation can create a more intense or dificult game for players when they have to avoid being seen and caught by the ghost. If it can fly through walls, it can unsuspectantly catch you from across the  shelf. 
 
 Although I'm going to have to make the shelves block it's view.
+
+___
+
+### Dec 2
+
+I started with making the patrol, I followed this [tutorial](https://youtu.be/m1x9YFzTX2A?si=i60WGgJPWNOb3NFM) to make the monster follow the player, and reused pieces of my Prototype4's walkingMonster to make it *only* follow the player when its within sight range. If the player is outside of the ghost's range, it'll lose interest and continue patrolling the store until the player walks back withint sight range.
+With Vector2 moveDirection implemented, the square will turn to face the direction it's moving. This way, the player will have an indication when the ghost is following it.
