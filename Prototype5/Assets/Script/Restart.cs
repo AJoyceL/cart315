@@ -27,4 +27,8 @@ public class Restart : MonoBehaviour
     {
         endText = "You were caught by the ghost!";
     }
+    public static void clearKey()
+    {
+        endText = "";
+    }
 }

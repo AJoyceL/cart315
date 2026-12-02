@@ -16,6 +16,7 @@ public class Cleaning : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerOver = true;
+            Keybinds.cleanKey();
         }
     }
 
@@ -24,6 +25,7 @@ public class Cleaning : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerOver = false;
+            Keybinds.clearKey();
         }
     }
 

@@ -142,4 +142,6 @@ With Vector2 moveDirection implemented, the square will turn to face the directi
 
 I reused my Prototype4 script to make the ghost's attack, with the playerInSight activated at 6f, and the playerInAtkRange = .5f, if the ghost's box collider hits the player's at .5f, it calls the lose scene.
 Seeing that I'm using the same scene for the timer and beign caught, I expanded the retsart script to adapt the text liek I did with the RestockingController and CleanignController. However, seeing that they're static texts(the text won't change gradually) I started the function with public static void.
- 
+
+I used the same structure as the Restart and score controllers to make the text change when the tasks are triggered. The text will say "Press E to restock" when the player collides with a shelv that needs restocking, and it'll say "Press SPACE to clean." when colliding with trash gameObjects. 
+The nexts tep will be to make the text follow the player gameObject as it moves aroudnthe store.

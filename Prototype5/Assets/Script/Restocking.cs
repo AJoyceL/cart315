@@ -20,12 +20,14 @@ public class Restocking : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerOver = true;
+            UpdatePrompt();
         }
 
         if (other.CompareTag("Arrow"))
         {
             arrowON = true;
             arrow = other.gameObject;
+            UpdatePrompt();
         }
     }
 
@@ -34,12 +36,14 @@ public class Restocking : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerOver = false;
+            UpdatePrompt();
         }
 
         if (other.CompareTag("Arrow"))
         {
             arrowON = false;
             arrow = null;
+            UpdatePrompt();
         }
     }
 
@@ -54,6 +58,17 @@ public class Restocking : MonoBehaviour
             restockingController.RestockShelf();
 
             Debug.Log("Shelf restocked!");
+        }
+    }
+    void UpdatePrompt()
+    {
+        if (playerOver && arrowON)
+        {
+            Keybinds.restockKey();
+        }
+        else
+        {
+            Keybinds.clearKey();
         }
     }
 }

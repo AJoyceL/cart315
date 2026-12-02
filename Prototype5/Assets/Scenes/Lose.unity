@@ -531,6 +531,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a842b9fb607e4b3986d6ce55d011aca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Restart
+  restartText: {fileID: 1771319837}
 --- !u!4 &1334664401
 Transform:
   m_ObjectHideFlags: 0
