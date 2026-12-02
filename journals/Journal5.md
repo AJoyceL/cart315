@@ -161,3 +161,6 @@ To increse the dificulty of the ghost, I made MonsterPresence to make the ghost 
 For the script, I reused previous scripts in this prototype.
 
 I used the same method as the NextShift's code to roload the previous scene when you lose. Though I removed the Int currentDay because I wanted to recall the day, not move to the following day.
+
+I finally got to the second anomaly: glitching shelves. Using the same reference for the monster presence, but changing it to TilemapRender instead of SpriteRender. With glitchspeed setting how fast the visibility should be, the Update's timer -= Time.deltaTime decreases the timer's value until timer <= 0, where the TilemapRender is reset. 
+It makes the glitching continious and ignorable, but the point of it is that the store is getting weird. I'll gradually add more glitching as the days go on.
