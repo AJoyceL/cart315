@@ -164,3 +164,10 @@ I used the same method as the NextShift's code to roload the previous scene when
 
 I finally got to the second anomaly: glitching shelves. Using the same reference for the monster presence, but changing it to TilemapRender instead of SpriteRender. With glitchspeed setting how fast the visibility should be, the Update's timer -= Time.deltaTime decreases the timer's value until timer <= 0, where the TilemapRender is reset. 
 It makes the glitching continious and ignorable, but the point of it is that the store is getting weird. I'll gradually add more glitching as the days go on.
+
+___
+
+### Dec 3
+
+I rewatched Markiplier's Night Shift video today and it gave me an idea. I could add an inventory to hold items for cleanign the floor and restokcing the shelves. It would make the player return to the storage room's door every time they want to restock a shelf. 
+Instead of using regular gameObjects called in the scene, I was thinking of adding them to the canvas so that it would always be in the same position when created. 
