@@ -119,6 +119,42 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &39140289 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4445622686009262153, guid: 18d0da2d656e34911acb0a75839f2d08, type: 3}
+  m_PrefabInstance: {fileID: 1626304862}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &39140295
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 39140289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fefd639e8b6a438dad16f9a12a2d570, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GlitchShelf
+  glitchSpeed: 0.4
+--- !u!1 &67335775 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8338939243356989092, guid: 18d0da2d656e34911acb0a75839f2d08, type: 3}
+  m_PrefabInstance: {fileID: 1626304862}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &67335783
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 67335775}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fefd639e8b6a438dad16f9a12a2d570, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GlitchShelf
+  glitchSpeed: 0.3
 --- !u!1839735485 &293025336 stripped
 Tilemap:
   m_CorrespondingSourceObject: {fileID: 2321311251700101684, guid: 18d0da2d656e34911acb0a75839f2d08, type: 3}
@@ -361,6 +397,24 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &709352117 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5608416368895027877, guid: 18d0da2d656e34911acb0a75839f2d08, type: 3}
+  m_PrefabInstance: {fileID: 1626304862}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &709352125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709352117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fefd639e8b6a438dad16f9a12a2d570, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GlitchShelf
+  glitchSpeed: 0.2
 --- !u!1 &1014478953
 GameObject:
   m_ObjectHideFlags: 0
@@ -440,6 +494,42 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1317077366 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7668281266011453236, guid: 18d0da2d656e34911acb0a75839f2d08, type: 3}
+  m_PrefabInstance: {fileID: 1626304862}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1317077372
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1317077366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fefd639e8b6a438dad16f9a12a2d570, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GlitchShelf
+  glitchSpeed: 0.5
+--- !u!1 &1447089611 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3305200305945492210, guid: 18d0da2d656e34911acb0a75839f2d08, type: 3}
+  m_PrefabInstance: {fileID: 1626304862}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1447089617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1447089611}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fefd639e8b6a438dad16f9a12a2d570, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GlitchShelf
+  glitchSpeed: 0.2
 --- !u!4 &1499810035 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7990239755543558475, guid: 092da43c1da7840d191cad97b5fd34f7, type: 3}
@@ -500,7 +590,22 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3305200305945492210, guid: 18d0da2d656e34911acb0a75839f2d08, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 1447089617}
+    - targetCorrespondingSourceObject: {fileID: 5608416368895027877, guid: 18d0da2d656e34911acb0a75839f2d08, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 709352125}
+    - targetCorrespondingSourceObject: {fileID: 7668281266011453236, guid: 18d0da2d656e34911acb0a75839f2d08, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 1317077372}
+    - targetCorrespondingSourceObject: {fileID: 4445622686009262153, guid: 18d0da2d656e34911acb0a75839f2d08, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 39140295}
+    - targetCorrespondingSourceObject: {fileID: 8338939243356989092, guid: 18d0da2d656e34911acb0a75839f2d08, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 67335783}
   m_SourcePrefab: {fileID: 100100000, guid: 18d0da2d656e34911acb0a75839f2d08, type: 3}
 --- !u!1839735485 &1712280303 stripped
 Tilemap:
@@ -529,7 +634,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7667812427249979941, guid: 99cdec3aa6113494fa65d9ea4b885de4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4.59
+      value: 5.57
       objectReference: {fileID: 0}
     - target: {fileID: 7667812427249979941, guid: 99cdec3aa6113494fa65d9ea4b885de4, type: 3}
       propertyPath: m_LocalPosition.y

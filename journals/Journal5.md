@@ -171,3 +171,5 @@ ___
 
 I rewatched Markiplier's Night Shift video today and it gave me an idea. I could add an inventory to hold items for cleanign the floor and restokcing the shelves. It would make the player return to the storage room's door every time they want to restock a shelf. 
 Instead of using regular gameObjects called in the scene, I was thinking of adding them to the canvas so that it would always be in the same position when created. 
+
+I duplicated Day3 to make a Dayy4 scene. Then I went through each day starting with Day3 to add glitchingShelf to the Day 4 to 6. In this loop, the first 2 days are regular shifts. Day 3 is the one that introduces anomalies, starting with 2 glitching shelves. Day 4 sees even more glitches. Day 5 presents the constant and lingering danger of a ghost that will kill you. Day 6, the last day of the shift, has the ghost phasing in and out of view. The uncertanty of the ghost's presence can create tension because you won't be able to see it until you're within it's range.
