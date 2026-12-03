@@ -49,7 +49,7 @@ public class Restocking : MonoBehaviour
 
     void Update()
     {
-        if (playerOver && arrowON && Keyboard.current.eKey.wasPressedThisFrame)
+        if (playerOver && arrowON && Keyboard.current.eKey.isPressed)
         {
             Destroy(arrow);
             arrowON = false;

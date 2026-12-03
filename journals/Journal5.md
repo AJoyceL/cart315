@@ -173,3 +173,9 @@ I rewatched Markiplier's Night Shift video today and it gave me an idea. I could
 Instead of using regular gameObjects called in the scene, I was thinking of adding them to the canvas so that it would always be in the same position when created. 
 
 I duplicated Day3 to make a Dayy4 scene. Then I went through each day starting with Day3 to add glitchingShelf to the Day 4 to 6. In this loop, the first 2 days are regular shifts. Day 3 is the one that introduces anomalies, starting with 2 glitching shelves. Day 4 sees even more glitches. Day 5 presents the constant and lingering danger of a ghost that will kill you. Day 6, the last day of the shift, has the ghost phasing in and out of view. The uncertanty of the ghost's presence can create tension because you won't be able to see it until you're within it's range.
+
+I downloaded the [box.png](https://www.vecteezy.com/png/73046249-pixel-cardboard-box-package-icon-for-delivery-and-shipping-illustration) and the [mop.png](https://www.vecteezy.com/png/72636723-pixel-art-broom-for-cleaning-enthusiasts) from vecteezy.com. 
+
+I prepared the inventory squares for the box and mop, each having an UI image to be setActive when the mop or box is picked up. I used the same method I used for to trigger the collider with a bool playerOver, and called the MopOver.cs in the cleaning.cs update. 
+SpriteRender controls whether the sprite is visible or not, with mopRender.enable = false when picked up and mopRender.enable = true when dropped. Similarly with the mopCollider, this will call back the mop's collider so that its active again after being drop.
+As of now, the player can only clean the floor if they picked up the mop. To drop the mop, I used the tabkey to enable the mop sprite in the player's position with trasnform.position = player.position. 

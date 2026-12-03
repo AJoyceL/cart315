@@ -4,6 +4,7 @@ using UnityEngine.InputSystem;
 public class Cleaning : MonoBehaviour
 {
     private bool playerOver;
+
     private CleaningController cleaningController;
 
     void Awake()
@@ -16,7 +17,11 @@ public class Cleaning : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerOver = true;
-            Keybinds.cleanKey();
+
+            if (MopOver.hasMop)
+            {
+                Keybinds.cleanKey();
+            }
         }
     }
 
@@ -31,7 +36,9 @@ public class Cleaning : MonoBehaviour
 
     void Update()
     {
-        if (playerOver && Keyboard.current.spaceKey.wasPressedThisFrame)
+        if (playerOver && MopOver.hasMop &&
+            Keyboard.current != null &&
+            Keyboard.current.spaceKey.isPressed)
         {
             cleaningController.CleanTrash();
 

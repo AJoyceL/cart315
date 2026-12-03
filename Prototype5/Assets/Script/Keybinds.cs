@@ -22,24 +22,14 @@ public class Keybinds : MonoBehaviour
         KeysText.text = keybindsText;
     }
 
-    // private void LateUpdate()
-    // {
-    //     if (target == null || KeysText == null) return;
-
-    //     Vector3 targetPos = target.position + offset;
-    //     targetPos.z = KeysText.transform.position.z;
-
-    //     KeysText.transform.position = Vector3.SmoothDamp(
-    //         KeysText.transform.position,
-    //         targetPos,
-    //         ref vel,
-    //         damping
-    //     );
-    // }
-
     public static void restockKey()
     {
         keybindsText = "Press E to restock.";
+    }
+    
+    public static void mopKey()
+    {
+        keybindsText = "Press SPACE to pick up the mop.";
     }
 
     public static void cleanKey()
