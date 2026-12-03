@@ -584,6 +584,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1264023798 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4729707872515260359, guid: af774ed3f01234c268c108176f459b00, type: 3}
+  m_PrefabInstance: {fileID: 634270429}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1499810035 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7990239755543558475, guid: 092da43c1da7840d191cad97b5fd34f7, type: 3}
@@ -706,6 +711,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 6421625946319336378, guid: c1ad25819000c4057b6fb51f68a33975, type: 3}
+      propertyPath: mopUI
+      value: 
+      objectReference: {fileID: 1264023798}
+    - target: {fileID: 6421625946319336378, guid: c1ad25819000c4057b6fb51f68a33975, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1499810035}
     - target: {fileID: 6611826234467527851, guid: c1ad25819000c4057b6fb51f68a33975, type: 3}
       propertyPath: m_LocalPosition.x
       value: -12.89

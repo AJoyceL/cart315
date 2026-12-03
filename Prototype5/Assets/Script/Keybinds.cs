@@ -24,17 +24,17 @@ public class Keybinds : MonoBehaviour
 
     public static void restockKey()
     {
-        keybindsText = "Press E to restock.";
+        keybindsText = "Press E to restock";
     }
     
     public static void mopKey()
     {
-        keybindsText = "Press SPACE to pick up the mop.";
+        keybindsText = "Press SPACE to pick up Press TAB to put down";
     }
 
     public static void cleanKey()
     {
-        keybindsText = "Press SPACE to clean.";
+        keybindsText = "Press SPACE to clean";
     }
 
     public static void clearKey()

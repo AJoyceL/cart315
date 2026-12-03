@@ -179,3 +179,5 @@ I downloaded the [box.png](https://www.vecteezy.com/png/73046249-pixel-cardboard
 I prepared the inventory squares for the box and mop, each having an UI image to be setActive when the mop or box is picked up. I used the same method I used for to trigger the collider with a bool playerOver, and called the MopOver.cs in the cleaning.cs update. 
 SpriteRender controls whether the sprite is visible or not, with mopRender.enable = false when picked up and mopRender.enable = true when dropped. Similarly with the mopCollider, this will call back the mop's collider so that its active again after being drop.
 As of now, the player can only clean the floor if they picked up the mop. To drop the mop, I used the tabkey to enable the mop sprite in the player's position with trasnform.position = player.position. 
+
+Since it works, I copy pased the Day1 mop into the rest of the day scenes.
