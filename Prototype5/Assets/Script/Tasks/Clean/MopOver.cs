@@ -42,8 +42,7 @@ public class MopOver : MonoBehaviour
 
     void Update()
     {
-        if (playerOver && Keyboard.current != null &&
-            Keyboard.current.spaceKey.isPressed)
+        if (playerOver && Keyboard.current != null && Keyboard.current.spaceKey.isPressed)
         {
             hasMop = true;
             mopUI.SetActive(true);

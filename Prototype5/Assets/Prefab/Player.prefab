@@ -106,7 +106,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b1ba525572ea45ebbdb7ab29dc57d9a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  speed: 5
+  speed: 20
   direction: {x: 0, y: 0}
 --- !u!61 &451213729954528864
 BoxCollider2D:
