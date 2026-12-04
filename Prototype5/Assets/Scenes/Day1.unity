@@ -880,7 +880,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7815586852171336945, guid: 092da43c1da7840d191cad97b5fd34f7, type: 3}
       propertyPath: speed
-      value: 20
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 7990239755543558475, guid: 092da43c1da7840d191cad97b5fd34f7, type: 3}
       propertyPath: m_LocalScale.x

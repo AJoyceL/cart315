@@ -14,7 +14,7 @@ Extra:
 
 I'm taking inspirations from previous supermarket horror games like *Night of The Consumers*, *Shift at Mightnight* and *Hellmart*. Although I won't be adding the anomaly or dopplegager detection aspect because I want the changes to be gradual over the days.
 
-Vladim recommended moving it to a night employee to make the prototype easier. The player would be cleaning and restoking shelves only without having to talk to customers.
+Vadim recommended moving it to a night employee to make the prototype easier. The player would be cleaning and restoking shelves only without having to talk to customers.
 In this case, I'm going to map larger than the camera view so that it follows the player chracter around. This way I can have falling shelves, moving or dissapearing items that the player just used or placed down, shadows and creatures appearing from the corner of the screen. 
 
 ___
@@ -184,3 +184,5 @@ Since it works, I copy pased the Day1 mop into the rest of the day scenes.
 
 I repeated the same for the box, colliding with the boxTrigger in the scene to call the boxUI in the canvas. I had a bit of issue at first. The debug message triggered but the boxUI load. I only realised my mistake when I looked at my Canvas prefab and saw that I hadn't created an image, but dragged the sprite into the canvas. That wa the reason it wouldn't appear.
 After fixing this issue, I incorporated the BoxOver.hasBox into the Restock.cs update so that the player needs the box to restock the shelves. I added a BoxUIImage in the BoxOver to call the boxUI, so that it can be called in Restock.cs to destroy both the arrow and make the boxUI invisible.
+
+Vadim recommended to make it possible to walk through glitching shelves and add an icon or srptie to let players know where to pick up the boxes.
