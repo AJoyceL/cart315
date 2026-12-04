@@ -29,6 +29,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Day6.unity
     guid: 08c7980a7b2bc46c081f8699612db68c
+  - enabled: 1
+    path: Assets/Scenes/End.unity
+    guid: 3eeec71e1e39e4568a1d6bd893bb10ce
+  - enabled: 1
+    path: Assets/Scenes/Day4.unity
+    guid: 000414f7647274bccaa0fe7e5680a617
+  - enabled: 1
+    path: Assets/Scenes/Day3.unity
+    guid: 97b80e4e61d044b508dea49ceadb6cde
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

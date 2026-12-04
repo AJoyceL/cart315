@@ -192,3 +192,9 @@ I moved the storage door trigger to an actual box at the front of the store so t
 Before I took a break, I made a Ending scene with End script to return to the start scene to replay the loop.
 
 I added an if statement in the ClockOut.cs that loads the End scene if the currentDay === 6.
+
+The last thing I did today, is removing the arrowcues location and remove the rigidbody2D for glitching shelves. Players cna now walk through them. I also increased the ghost count in days. 
+- Day 4 has a ghost.
+- Day 5 has 2 ghosts.
+- Day 6 has 2 always visible ghosts and 1 vanishing ghost.
+My aim was to make the playthrough more dificult with multiple enemies. 
