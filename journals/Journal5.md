@@ -183,3 +183,4 @@ As of now, the player can only clean the floor if they picked up the mop. To dro
 Since it works, I copy pased the Day1 mop into the rest of the day scenes.
 
 I repeated the same for the box, colliding with the boxTrigger in the scene to call the boxUI in the canvas. I had a bit of issue at first. The debug message triggered but the boxUI load. I only realised my mistake when I looked at my Canvas prefab and saw that I hadn't created an image, but dragged the sprite into the canvas. That wa the reason it wouldn't appear.
+After fixing this issue, I incorporated the BoxOver.hasBox into the Restock.cs update so that the player needs the box to restock the shelves. I added a BoxUIImage in the BoxOver to call the boxUI, so that it can be called in Restock.cs to destroy both the arrow and make the boxUI invisible.

@@ -47,22 +47,30 @@ public class Restocking : MonoBehaviour
         }
     }
 
+
     void Update()
     {
-        if (playerOver && arrowON && Keyboard.current.eKey.isPressed)
+        if (playerOver && arrowON && arrow != null && BoxOver.hasBox &&  Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame)
         {
             Destroy(arrow);
+
             arrowON = false;
             arrow = null;
-            
+
+            BoxOver.hasBox = false;
+            BoxOver.boxUIImage.SetActive(false);
+
             restockingController.RestockShelf();
 
             Debug.Log("Shelf restocked!");
+
+            UpdatePrompt();
         }
     }
+
     void UpdatePrompt()
     {
-        if (playerOver && arrowON)
+        if (playerOver && arrowON && arrow != null && BoxOver.hasBox)
         {
             Keybinds.restockKey();
         }

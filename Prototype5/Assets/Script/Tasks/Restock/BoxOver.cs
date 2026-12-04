@@ -9,9 +9,11 @@ public class BoxOver : MonoBehaviour
     public GameObject boxUI;
 
     public static bool hasBox = false;
+    public static GameObject boxUIImage;
 
     void Start()
     {
+        boxUIImage = boxUI;
         boxUI.SetActive(false);
         hasBox = false;
     }
@@ -21,6 +23,7 @@ public class BoxOver : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerOver = true;
+            Keybinds.boxKey();
         }
     }
 
@@ -29,13 +32,13 @@ public class BoxOver : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerOver = false;
+            Keybinds.clearKey();
         }
     }
 
     void Update()
     {
-        if (playerOver && Keyboard.current != null &&
-            Keyboard.current.eKey.isPressed)
+        if (playerOver && Keyboard.current != null && Keyboard.current.qKey.isPressed && !hasBox)
         {
             hasBox = true;
             boxUI.SetActive(true);

@@ -24,7 +24,7 @@ public class Keybinds : MonoBehaviour
 
     public static void boxKey()
     {
-        keybindsText = "Press E to pick up";
+        keybindsText = "Press Q to pick up";
     }
 
     public static void restockKey()
