@@ -186,3 +186,7 @@ I repeated the same for the box, colliding with the boxTrigger in the scene to c
 After fixing this issue, I incorporated the BoxOver.hasBox into the Restock.cs update so that the player needs the box to restock the shelves. I added a BoxUIImage in the BoxOver to call the boxUI, so that it can be called in Restock.cs to destroy both the arrow and make the boxUI invisible.
 
 Vadim recommended to make it possible to walk through glitching shelves and add an icon or srptie to let players know where to pick up the boxes.
+
+I moved the storage door trigger to an actual box at the front of the store so that players know where to pick boxes up. I added Keybind texts, so when the player collides with trash without a mop it'll tell you to pick up the mop and pick up a box if the player doesn't have a box when interacting with shelves.
+
+Before I took a break, I made a Ending scene with End script to return to the start scene to replay the loop.

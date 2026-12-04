@@ -31,6 +31,10 @@ public class Keybinds : MonoBehaviour
     {
         keybindsText = "Press E to restock";
     }
+    public static void restockInfoKey()
+    {
+        keybindsText = "You need a box to restock";
+    }
     
     public static void mopKey()
     {
@@ -40,6 +44,11 @@ public class Keybinds : MonoBehaviour
     public static void cleanKey()
     {
         keybindsText = "Press SPACE to clean";
+    }
+
+    public static void cleanInfoKey()
+    {
+        keybindsText = "You need a mop to clean";
     }
 
     public static void clearKey()

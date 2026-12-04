@@ -74,6 +74,10 @@ public class Restocking : MonoBehaviour
         {
             Keybinds.restockKey();
         }
+        else if (playerOver && arrowON && arrow != null)
+        {
+            Keybinds.restockInfoKey();
+        }
         else
         {
             Keybinds.clearKey();

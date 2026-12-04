@@ -22,6 +22,10 @@ public class Cleaning : MonoBehaviour
             {
                 Keybinds.cleanKey();
             }
+            else
+            {
+                Keybinds.cleanInfoKey();
+            }
         }
     }
 
@@ -36,9 +40,7 @@ public class Cleaning : MonoBehaviour
 
     void Update()
     {
-        if (playerOver && MopOver.hasMop &&
-            Keyboard.current != null &&
-            Keyboard.current.spaceKey.isPressed)
+        if (playerOver && MopOver.hasMop && Keyboard.current != null &&  Keyboard.current.spaceKey.isPressed)
         {
             cleaningController.CleanTrash();
 
