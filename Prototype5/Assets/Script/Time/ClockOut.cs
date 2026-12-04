@@ -46,6 +46,11 @@ public class ClockOut : MonoBehaviour
                 NextShift.nextScene = "Day" + (currentDay + 1);
 
                 SceneManager.LoadScene("Win");
+
+                if (currentDay == 6)
+                {
+                    SceneManager.LoadScene("End");
+                }
             }
         }
     }

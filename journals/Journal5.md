@@ -190,3 +190,5 @@ Vadim recommended to make it possible to walk through glitching shelves and add 
 I moved the storage door trigger to an actual box at the front of the store so that players know where to pick boxes up. I added Keybind texts, so when the player collides with trash without a mop it'll tell you to pick up the mop and pick up a box if the player doesn't have a box when interacting with shelves.
 
 Before I took a break, I made a Ending scene with End script to return to the start scene to replay the loop.
+
+I added an if statement in the ClockOut.cs that loads the End scene if the currentDay === 6.
