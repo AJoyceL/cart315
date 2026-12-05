@@ -198,3 +198,10 @@ The last thing I did today, is removing the arrowcues location and remove the ri
 - Day 5 has 2 ghosts.
 - Day 6 has 2 always visible ghosts and 1 vanishing ghost.
 My aim was to make the playthrough more dificult with multiple enemies. 
+
+___
+
+### Dec 4
+
+I'm planning on finishing this today. I realised one thing while scaling my Unity scene, the canvas didn't scale to fit the screen size. So I looked online to see fi there was a way to do it and google told me I had to use Canvas Scale. I changed the UI scale mode to scale with screen, typed in 1920 x 1080 resolution and adjusted the match to width or height to 0.5. 
+With that, the last thing I need is to add audio to my prototype.
