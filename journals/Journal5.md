@@ -205,3 +205,10 @@ ___
 
 I'm planning on finishing this today. I realised one thing while scaling my Unity scene, the canvas didn't scale to fit the screen size. So I looked online to see fi there was a way to do it and google told me I had to use Canvas Scale. I changed the UI scale mode to scale with screen, typed in 1920 x 1080 resolution and adjusted the match to width or height to 0.5. 
 With that, the last thing I need is to add audio to my prototype.
+
+I downloaded these audios:
+- [Sweeping](https://freesound.org/people/CharleneZ/sounds/326343/)
+- [Bottle Clink](https://freesound.org/people/schoman3/sounds/506913/)
+- [Ghost Moan](https://freesound.org/people/Billy_Storm/sounds/164285/)
+- [Footstep](https://freesound.org/people/DWOBoyle/sounds/458367/)
+- [Retro music](https://freesound.org/people/DominikBraun/sounds/483502/)
