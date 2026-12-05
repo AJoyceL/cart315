@@ -3,7 +3,7 @@ using UnityEngine.SceneManagement;
 
 public class StartGame : MonoBehaviour
 {
-    // Update is called once per frame
+    // Loads the Day1 scene when the Start button is pressed.
     public void LoadGame()
     {
         SceneManager.LoadScene("Day1");

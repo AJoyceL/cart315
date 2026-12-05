@@ -227,4 +227,6 @@ Since I didn't need the movement if statements used for the previous prototype, 
 I tried it once, like this and it wouldn't work, the audio wouldn't play and an error popped up in the console. I didn't really know what else I was missing, so I pasted it into ChatGPT. I asked it to explain what my mistake was. It told me that the way the movement distance was measure needed to be changed: _distance += _player.GroundDistanceThisFrame;. It recommended to use _rigidBody.linearVelocity.magnitude * Time.deltaTime. This fixed the problem I had, and now it works.
 All that was left was to adjust the distance and volume. 
 
+To save me time, I had AI write comments for all my scripts without changing my code. I also changed the time from 7:00 to 9:00 so players have a shorter time to complete all tasks, because I felt like 5 minutes gave players too much time to complete the tasks so I shortened it to 2 minutes.
+I play-tested the whole week with 2 mintues, and most of the time, I was able to finish with at least 30 seconds to spare. It works and is finalised.
 With all this, I think I'm done with this prototype.
