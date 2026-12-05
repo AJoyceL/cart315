@@ -2350,6 +2350,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd783f9a9405547dd983e3d7d5c1103e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Restocking
+  restockSound: {fileID: 4808692618962496900, guid: c36b3dd27c20144fda1351601c57e567, type: 3}
 --- !u!19719996 &3196097564378183679
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -3298,6 +3299,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd783f9a9405547dd983e3d7d5c1103e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Restocking
+  restockSound: {fileID: 4808692618962496900, guid: c36b3dd27c20144fda1351601c57e567, type: 3}
 --- !u!19719996 &7581947464619236451
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -4130,6 +4132,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd783f9a9405547dd983e3d7d5c1103e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Restocking
+  restockSound: {fileID: 4808692618962496900, guid: c36b3dd27c20144fda1351601c57e567, type: 3}
 --- !u!19719996 &3522875043085079315
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -5000,6 +5003,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd783f9a9405547dd983e3d7d5c1103e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Restocking
+  restockSound: {fileID: 4808692618962496900, guid: c36b3dd27c20144fda1351601c57e567, type: 3}
 --- !u!19719996 &2140966295069332176
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -5890,6 +5894,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd783f9a9405547dd983e3d7d5c1103e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Restocking
+  restockSound: {fileID: 4808692618962496900, guid: c36b3dd27c20144fda1351601c57e567, type: 3}
 --- !u!19719996 &7393496674694487576
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -8893,6 +8898,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd783f9a9405547dd983e3d7d5c1103e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Restocking
+  restockSound: {fileID: 4808692618962496900, guid: c36b3dd27c20144fda1351601c57e567, type: 3}
 --- !u!19719996 &7967323869701639684
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -9765,6 +9771,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd783f9a9405547dd983e3d7d5c1103e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Restocking
+  restockSound: {fileID: 4808692618962496900, guid: c36b3dd27c20144fda1351601c57e567, type: 3}
 --- !u!19719996 &1663033507810534469
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -10715,6 +10722,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd783f9a9405547dd983e3d7d5c1103e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Restocking
+  restockSound: {fileID: 4808692618962496900, guid: c36b3dd27c20144fda1351601c57e567, type: 3}
 --- !u!19719996 &2017431342268158337
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -11665,6 +11673,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd783f9a9405547dd983e3d7d5c1103e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Restocking
+  restockSound: {fileID: 4808692618962496900, guid: c36b3dd27c20144fda1351601c57e567, type: 3}
 --- !u!19719996 &7179207700249948116
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -109323,6 +109332,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd783f9a9405547dd983e3d7d5c1103e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Restocking
+  restockSound: {fileID: 4808692618962496900, guid: c36b3dd27c20144fda1351601c57e567, type: 3}
 --- !u!19719996 &5570916313433040821
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -110195,6 +110205,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd783f9a9405547dd983e3d7d5c1103e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Restocking
+  restockSound: {fileID: 4808692618962496900, guid: c36b3dd27c20144fda1351601c57e567, type: 3}
 --- !u!19719996 &5438773152410809442
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -111223,6 +111234,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd783f9a9405547dd983e3d7d5c1103e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Restocking
+  restockSound: {fileID: 4808692618962496900, guid: c36b3dd27c20144fda1351601c57e567, type: 3}
 --- !u!19719996 &3795075670902186662
 TilemapCollider2D:
   m_ObjectHideFlags: 0
@@ -112119,6 +112131,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd783f9a9405547dd983e3d7d5c1103e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Restocking
+  restockSound: {fileID: 4808692618962496900, guid: c36b3dd27c20144fda1351601c57e567, type: 3}
 --- !u!19719996 &4004766224698329495
 TilemapCollider2D:
   m_ObjectHideFlags: 0

@@ -7,6 +7,7 @@ public class BoxOver : MonoBehaviour
     private bool playerOver;
 
     public GameObject boxUI;
+    public AudioSource boxPickupSound;
 
     public static bool hasBox = false;
     public static GameObject boxUIImage;
@@ -42,6 +43,7 @@ public class BoxOver : MonoBehaviour
         {
             hasBox = true;
             boxUI.SetActive(true);
+            boxPickupSound.Play();
 
             Debug.Log("Box picked up!");
         }

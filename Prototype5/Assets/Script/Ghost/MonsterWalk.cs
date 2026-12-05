@@ -12,6 +12,7 @@ public class MonsterPatrol : MonoBehaviour
     public float waitTime = 2f;
     private float sightRange = 6f;
     private float atkRange = .5f;
+    public AudioSource ghostMoan;
 
     private Vector3 targetPosition;
     private float waitTimer;
@@ -33,6 +34,7 @@ public class MonsterPatrol : MonoBehaviour
     void Start()
     {
         ChooseDestination();
+        ghostMoan.Play();
 
         GameObject player = GameObject.FindGameObjectWithTag("Player");
 

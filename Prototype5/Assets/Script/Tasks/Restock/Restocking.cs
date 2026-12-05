@@ -7,6 +7,7 @@ public class Restocking : MonoBehaviour
     private bool playerOver;
     private bool arrowON;
     private GameObject arrow;
+    public AudioSource restockSound;
 
     private RestockingController restockingController;
 
@@ -44,6 +45,7 @@ public class Restocking : MonoBehaviour
             arrowON = false;
             arrow = null;
             UpdatePrompt();
+            Debug.Log("Arrow detected!");
         }
     }
 
@@ -59,6 +61,7 @@ public class Restocking : MonoBehaviour
 
             BoxOver.hasBox = false;
             BoxOver.boxUIImage.SetActive(false);
+            restockSound.Play();
 
             restockingController.RestockShelf();
 

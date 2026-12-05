@@ -105,7 +105,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ba885e0cd02914969a153a3d772bfa9b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Cleaning
-  mopUI: {fileID: 0}
+  cleanSound: {fileID: 2536073937428236259, guid: 738ab9f842e5f4d159055e65980c6573, type: 3}
 --- !u!61 &3242883539867563201
 BoxCollider2D:
   m_ObjectHideFlags: 0

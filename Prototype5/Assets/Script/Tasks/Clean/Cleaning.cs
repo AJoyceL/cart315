@@ -4,12 +4,14 @@ using UnityEngine.InputSystem;
 public class Cleaning : MonoBehaviour
 {
     private bool playerOver;
+    private AudioSource sweepSound;
 
     private CleaningController cleaningController;
 
     void Awake()
     {
         cleaningController = FindFirstObjectByType<CleaningController>();
+        sweepSound = GameObject.Find("Sweep").GetComponent<AudioSource>();
     }
 
     void OnTriggerEnter2D(Collider2D other)
@@ -43,6 +45,7 @@ public class Cleaning : MonoBehaviour
         if (playerOver && MopOver.hasMop && Keyboard.current != null &&  Keyboard.current.spaceKey.isPressed)
         {
             cleaningController.CleanTrash();
+            sweepSound.Play();
 
             Destroy(gameObject);
 

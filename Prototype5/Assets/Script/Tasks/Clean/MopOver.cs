@@ -6,6 +6,7 @@ public class MopOver : MonoBehaviour
     private bool playerOver;
 
     public GameObject mopUI;
+    public AudioSource mopPickupSound;
     public Transform player;
 
     public static bool hasMop = false;
@@ -46,6 +47,7 @@ public class MopOver : MonoBehaviour
         {
             hasMop = true;
             mopUI.SetActive(true);
+            mopPickupSound.Play();
 
             mopCollider.enabled = false;
             mopRenderer.enabled = false;
@@ -58,6 +60,7 @@ public class MopOver : MonoBehaviour
         {
             mopUI.SetActive(false);
             hasMop = false;
+            mopPickupSound.Play();
 
             transform.position = player.position;
 

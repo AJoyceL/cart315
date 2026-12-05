@@ -207,8 +207,24 @@ I'm planning on finishing this today. I realised one thing while scaling my Unit
 With that, the last thing I need is to add audio to my prototype.
 
 I downloaded these audios:
-- [Sweeping](https://freesound.org/people/CharleneZ/sounds/326343/)
+- [Sweeping](https://freesound.org/people/BeaconStudio/sounds/856644/)
 - [Bottle Clink](https://freesound.org/people/schoman3/sounds/506913/)
 - [Ghost Moan](https://freesound.org/people/Billy_Storm/sounds/164285/)
 - [Footstep](https://freesound.org/people/DWOBoyle/sounds/458367/)
 - [Retro music](https://freesound.org/people/DominikBraun/sounds/483502/)
+- [Box sound](https://freesound.org/people/DominikBraun/sounds/483502/)
+- [Lose music](https://freesound.org/people/Volvion/sounds/324088/)
+
+For the box, mop, restocking and ghost, I created empty objects in the scene with to call the audio object in their respective task. I used public AudioSource to call the object and (sound).Play(); when the keybind is pressed.
+Cleaning took me a differnt path, I had to create a game object in Player with the sweep soun, then call it in cleaning with GameObject.Find("Sweep").GetComponent<AudioSource>();. I ran into the issue that I couldn't call an audio if it were a prefab and the trash sprite is a prefab so it can't find the scene audio without being placed in it first. This method sovles the issue, going straight to find the gameobject wihtout me having to assign it manualy. 
+The start, lose, win and end scenes have an emptu object assigned since the music plays on loop. 
+The store also plays the retro music on loop as backgroudn music.
+
+The hardest part the player footsteps. I wanted to reuse the footstep script from the CART315FirstPerson, but I couldn't just attach it to my player prefab. So I tried to adapt it to fit my new script. 
+
+I starrted by replacing variables that I didn't have with those I had, like the private FPController _player; with private PlayerMovement _player; and private Rigidbody2D _rigidBody;. In turn those variables also chane the rest of the script that used the previously assigned names.
+Since I didn't need the movement if statements used for the previous prototype, I replaced it with _player == null || _rigidBody == null || _player.direction == Vector2.zero. 
+I tried it once, like this and it wouldn't work, the audio wouldn't play and an error popped up in the console. I didn't really know what else I was missing, so I pasted it into ChatGPT. I asked it to explain what my mistake was. It told me that the way the movement distance was measure needed to be changed: _distance += _player.GroundDistanceThisFrame;. It recommended to use _rigidBody.linearVelocity.magnitude * Time.deltaTime. This fixed the problem I had, and now it works.
+All that was left was to adjust the distance and volume. 
+
+With all this, I think I'm done with this prototype.
